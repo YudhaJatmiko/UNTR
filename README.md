@@ -304,13 +304,28 @@ pip install -r requirements.txt --force-reinstall
 
 This financial analysis platform is designed for professional use in:
 - Investment research and due diligence
-- Portfolio management and monitoring  
-- Financial consulting and advisory services
+- Portfolio management and monitoring 
 - Academic research and education
 
----
+## To run the Streamlit dashboard locally,here are the step-by-step instructions:
 
-**Professional Financial Analysis Platform**  
-*Built for Investment Excellence*
+  1. Install Streamlit (if not already
+  installed):
+  pip install streamlit
 
-Last Updated: August 2025
+  2. Navigate to your project directory:
+  cd /Users/yudhajatmiko/CFI/Test_py
+
+  3. Run the Streamlit app:
+  streamlit run interactive_benchmarking.py
+
+  4. Access the dashboard:
+  - Streamlit will automatically open your
+  browser
+  - If it doesn't, go to:
+  http://localhost:8501
+
+  5. If you get the plotly error, install it
+  first:
+  pip install plotly
+  streamlit run interactive_benchmarking.py
