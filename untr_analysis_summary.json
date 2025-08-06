@@ -1,0 +1,59 @@
+{
+  "fundamentals": {
+    "company": "United Tractors Tbk",
+    "ticker": "UNTR.JK",
+    "sector": "Mining & Heavy Equipment",
+    "market_cap_idr": 95000000000000,
+    "revenue_ttm": 50000000000000,
+    "net_income": 8000000000000,
+    "total_assets": 75000000000000,
+    "shareholders_equity": 35000000000000,
+    "total_debt": 15000000000000,
+    "free_cash_flow": 6000000000000
+  },
+  "ratios": {
+    "pe_ratio": 11.875,
+    "pb_ratio": 2.7142857142857144,
+    "ps_ratio": 1.9,
+    "profit_margin": 16.0,
+    "roe": 22.857142857142858,
+    "roa": 10.666666666666668,
+    "debt_to_equity": 0.42857142857142855,
+    "fcf_yield": 6.315789473684211
+  },
+  "peers": {
+    "UNTR": {
+      "name": "United Tractors Tbk",
+      "pe": 11.875,
+      "pb": 2.7142857142857144,
+      "roe": 22.857142857142858,
+      "debt_equity": 0.42857142857142855,
+      "profit_margin": 16.0
+    },
+    "PTBA": {
+      "name": "Bukit Asam Tbk",
+      "pe": 8.5,
+      "pb": 2.1,
+      "roe": 24.7,
+      "debt_equity": 0.31,
+      "profit_margin": 18.5
+    },
+    "ADRO": {
+      "name": "Adaro Energy Tbk",
+      "pe": 6.2,
+      "pb": 1.8,
+      "roe": 29.1,
+      "debt_equity": 0.55,
+      "profit_margin": 25.2
+    },
+    "ITMG": {
+      "name": "Indo Tambangraya Megah",
+      "pe": 5.8,
+      "pb": 1.4,
+      "roe": 24.1,
+      "debt_equity": 0.28,
+      "profit_margin": 22.8
+    }
+  },
+  "analysis_date": "2025-08-06T14:47:05.720102"
+}
